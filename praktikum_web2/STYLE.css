@@ -1,0 +1,55 @@
+/* Reset dasar */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Container utama */
+#box {
+    width: 900px;
+    margin: 30px auto;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+/* Header */
+#header {
+    background-color: orange;
+    padding: 25px;
+    text-align: center;
+    color: white;
+}
+
+/* Menu */
+#menubar {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+#menubar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+#menubar a:hover {
+    color: yellow;
+}
+
+/* Konten */
+#konten {
+    padding: 20px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Footer */
+#footer {
+    background-color: #555;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
